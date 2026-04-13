@@ -1,0 +1,4094 @@
+{
+  "אגמיה/אגמית מצויה": {
+    "latin": "Fulica atra",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Fulica atra": {
+    "latin": "Fulica atra",
+    "hebrew": "אגמיה/אגמית מצויה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "אדום-חזה": {
+    "latin": "Erithacus rubecula",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Erithacus rubecula": {
+    "latin": "Erithacus rubecula",
+    "hebrew": "אדום-חזה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אווז אפור": {
+    "latin": "Anser anser",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anser anser": {
+    "latin": "Anser anser",
+    "hebrew": "אווז אפור",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אווז לבן מצח": {
+    "latin": "Anser albifrons",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anser albifrons": {
+    "latin": "Anser albifrons",
+    "hebrew": "אווז לבן מצח",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אווז קטן": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "אוזנן": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "אוח מדברי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "אוח עיטי/אוח מצוי": {
+    "latin": "Bubo bubo",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Bubo bubo": {
+    "latin": "Bubo bubo",
+    "hebrew": "אוח עיטי/אוח מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "איה מצויצת": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אייל אדמוני": {
+    "latin": "Cervus elaphus",
+    "class": "יונקים",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Cervus elaphus": {
+    "latin": "Cervus elaphus",
+    "hebrew": "אייל אדמוני",
+    "class": "יונקים",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אייל הכרמל": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "איית צרעים": {
+    "latin": "Pernis apivorus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Pernis apivorus": {
+    "latin": "Pernis apivorus",
+    "hebrew": "איית צרעים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אילנית מצויה": {
+    "latin": "Hyla savignyi",
+    "class": "דו-חיים",
+    "status": "עתידו בסכנה"
+  },
+  "Hyla savignyi": {
+    "latin": "Hyla savignyi",
+    "hebrew": "אילנית מצויה",
+    "class": "דו-חיים",
+    "status": "עתידו בסכנה"
+  },
+  "אנפה אפורה": {
+    "latin": "Ardea cinerea",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Ardea cinerea": {
+    "latin": "Ardea cinerea",
+    "hebrew": "אנפה אפורה",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "אנפה ארגמנית": {
+    "latin": "Ardea purpurea",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Ardea purpurea": {
+    "latin": "Ardea purpurea",
+    "hebrew": "אנפה ארגמנית",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "אנפה מסורטטת": {
+    "latin": "Botaurus stellaris",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Botaurus stellaris": {
+    "latin": "Botaurus stellaris",
+    "hebrew": "אנפה מסורטטת",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אנפית בקר": {
+    "latin": "Bubulcus ibis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Bubulcus ibis": {
+    "latin": "Bubulcus ibis",
+    "hebrew": "אנפית בקר",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "אנפית גמדית": {
+    "latin": "Ixobrychus minutus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Ixobrychus minutus": {
+    "latin": "Ixobrychus minutus",
+    "hebrew": "אנפית גמדית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "אנפית מנגרובים": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "אנפית סוף": {
+    "latin": "Ardeola ralloides",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Ardeola ralloides": {
+    "latin": "Ardeola ralloides",
+    "hebrew": "אנפית סוף",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "אנפת לילה": {
+    "latin": "Nycticorax nycticorax",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Nycticorax nycticorax": {
+    "latin": "Nycticorax nycticorax",
+    "hebrew": "אנפת לילה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "אפעה מגוון": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "ארבע-קו": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "ארנבון אירופי": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "מבוית"
+  },
+  "ארנבת מצויה": {
+    "latin": "Lepus capensis",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Lepus capensis": {
+    "latin": "Lepus capensis",
+    "hebrew": "ארנבת מצויה",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "ארנריה אדמונית": {
+    "latin": "Arenaria interpres",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Arenaria interpres": {
+    "latin": "Arenaria interpres",
+    "hebrew": "ארנריה אדמונית",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "אשמן גדול": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "": {
+    "latin": "",
+    "hebrew": "תרנגולת",
+    "class": "עופות",
+    "status": "מבוית"
+  },
+  "אשף": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסיכון נמוך"
+  },
+  "בארית הרים": {
+    "latin": "Petronia petronia",
+    "class": "עופות",
+    "status": "חסר מידע"
+  },
+  "Petronia petronia": {
+    "latin": "Petronia petronia",
+    "hebrew": "בארית הרים",
+    "class": "עופות",
+    "status": "חסר מידע"
+  },
+  "בולבול ממושקף": {
+    "latin": "Pycnonotus xanthopygos",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Pycnonotus xanthopygos": {
+    "latin": "Pycnonotus xanthopygos",
+    "hebrew": "בולבול ממושקף",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "בז אדום": {
+    "latin": "Falco naumanni",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Falco naumanni": {
+    "latin": "Falco naumanni",
+    "hebrew": "בז אדום",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "בז גמדי": {
+    "latin": "Falco columbarius",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Falco columbarius": {
+    "latin": "Falco columbarius",
+    "hebrew": "בז גמדי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "בז חופים": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "בז מדברי": {
+    "latin": "Falco pelegrinoides",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Falco pelegrinoides": {
+    "latin": "Falco pelegrinoides",
+    "hebrew": "בז מדברי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "בז מצוי": {
+    "latin": "Falco tinnunculus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Falco tinnunculus": {
+    "latin": "Falco tinnunculus",
+    "hebrew": "בז מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "בז נודד": {
+    "latin": "Falco peregrinus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Falco peregrinus": {
+    "latin": "Falco peregrinus",
+    "hebrew": "בז נודד",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "בז עצים": {
+    "latin": "Falco subbuteo",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Falco subbuteo": {
+    "latin": "Falco subbuteo",
+    "hebrew": "בז עצים",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "בז ערב": {
+    "latin": "Falco vespertinus",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Falco vespertinus": {
+    "latin": "Falco vespertinus",
+    "hebrew": "בז ערב",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "בז צוקים": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "בז ציידים": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה (עולמי)"
+  },
+  "בזבוז אירופי": {
+    "latin": "Serinus serinus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Serinus serinus": {
+    "latin": "Serinus serinus",
+    "hebrew": "בזבוז אירופי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "ביצנית אדומת-רגל": {
+    "latin": "Tringa erythropus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Tringa erythropus": {
+    "latin": "Tringa erythropus",
+    "hebrew": "ביצנית אדומת-רגל",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ביצנית אפורה": {
+    "latin": "Xenus cinereus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Xenus cinereus": {
+    "latin": "Xenus cinereus",
+    "hebrew": "ביצנית אפורה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ביצנית ירוקת-רגל": {
+    "latin": "Tringa nebularia",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Tringa nebularia": {
+    "latin": "Tringa nebularia",
+    "hebrew": "ביצנית ירוקת-רגל",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ביצנית לבנת-בטן": {
+    "latin": "Actitis hypoleucos",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Actitis hypoleucos": {
+    "latin": "Actitis hypoleucos",
+    "hebrew": "ביצנית לבנת-בטן",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ביצנית לבנת-כנף": {
+    "latin": "Tringa totanus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Tringa totanus": {
+    "latin": "Tringa totanus",
+    "hebrew": "ביצנית לבנת-כנף",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ביצנית מנומרת": {
+    "latin": "Tringa glareola",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Tringa glareola": {
+    "latin": "Tringa glareola",
+    "hebrew": "ביצנית מנומרת",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ביצנית עדינה": {
+    "latin": "Tringa stagnatilis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Tringa stagnatilis": {
+    "latin": "Tringa stagnatilis",
+    "hebrew": "ביצנית עדינה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ביצנית שחורת-כנף": {
+    "latin": "Tringa ochropus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Tringa ochropus": {
+    "latin": "Tringa ochropus",
+    "hebrew": "ביצנית שחורת-כנף",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "בראוגר": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "ברבור מצוי": {
+    "latin": "Cygnus olor",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Cygnus olor": {
+    "latin": "Cygnus olor",
+    "hebrew": "ברבור מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ברודית גדולה": {
+    "latin": "Porzana porzana",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Porzana porzana": {
+    "latin": "Porzana porzana",
+    "hebrew": "ברודית גדולה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ברודית גמדית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ברודית קטנה": {
+    "latin": "Porzana parva",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Porzana parva": {
+    "latin": "Porzana parva",
+    "hebrew": "ברודית קטנה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ברווז אפור": {
+    "latin": "Anas strepera",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anas strepera": {
+    "latin": "Anas strepera",
+    "hebrew": "ברווז אפור",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ברווז חד-זנב": {
+    "latin": "Anas acuta",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anas acuta": {
+    "latin": "Anas acuta",
+    "hebrew": "ברווז חד-זנב",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ברווז משויש": {
+    "latin": "Marmaronetta angustirostris",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Marmaronetta angustirostris": {
+    "latin": "Marmaronetta angustirostris",
+    "hebrew": "ברווז משויש",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "ברווז צהוב-מצח": {
+    "latin": "Anas penelope",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anas penelope": {
+    "latin": "Anas penelope",
+    "hebrew": "ברווז צהוב-מצח",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "ברכיה": {
+    "latin": "Anas platyrhynchos",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Anas platyrhynchos": {
+    "latin": "Anas platyrhynchos",
+    "hebrew": "ברכיה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "גדרון מצוי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "גיבתון אדום מקור": {
+    "latin": "Emberiza caesia",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Emberiza caesia": {
+    "latin": "Emberiza caesia",
+    "hebrew": "גיבתון אדום מקור",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "גיבתון אפור": {
+    "latin": "Emberiza cineracea",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Emberiza cineracea": {
+    "latin": "Emberiza cineracea",
+    "hebrew": "גיבתון אפור",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "גיבתון גנים": {
+    "latin": "Emberiza hortulana",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Emberiza hortulana": {
+    "latin": "Emberiza hortulana",
+    "hebrew": "גיבתון גנים",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "גיבתון לבן-גרון": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "גיבתון סוף": {
+    "latin": "Emberiza schoeniclus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Emberiza schoeniclus": {
+    "latin": "Emberiza schoeniclus",
+    "hebrew": "גיבתון סוף",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "גיבתון עפרוני": {
+    "latin": "Miliaria calandra",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Miliaria calandra": {
+    "latin": "Miliaria calandra",
+    "hebrew": "גיבתון עפרוני",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "גיבתון שחור ראש": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "גירית מצויה": {
+    "latin": "Meles meles",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Meles meles": {
+    "latin": "Meles meles",
+    "hebrew": "גירית מצויה",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "גרביל אלנבי": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "גרביל סלעים": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "דאה שחורת-כתף": {
+    "latin": "Elanus caeruleus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Elanus caeruleus": {
+    "latin": "Elanus caeruleus",
+    "hebrew": "דאה שחורת-כתף",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "דוחל __": {
+    "latin": "Saxicola rubicola",
+    "class": "עופות",
+    "status": "חסר מידע"
+  },
+  "Saxicola rubicola": {
+    "latin": "Saxicola rubicola",
+    "hebrew": "דוחל __",
+    "class": "עופות",
+    "status": "חסר מידע"
+  },
+  "דוחל חום-גרון": {
+    "latin": "Saxicola rubetra",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Saxicola rubetra": {
+    "latin": "Saxicola rubetra",
+    "hebrew": "דוחל חום-גרון",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "דוחל מזרחי": {
+    "latin": "Saxicola maurus",
+    "class": "עופות",
+    "status": "אין עדיין הערכה"
+  },
+  "Saxicola maurus": {
+    "latin": "Saxicola maurus",
+    "hebrew": "דוחל מזרחי",
+    "class": "עופות",
+    "status": "אין עדיין הערכה"
+  },
+  "דוחל שחור-גרון": {
+    "latin": "Saxicola torquata",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Saxicola torquata": {
+    "latin": "Saxicola torquata",
+    "hebrew": "דוחל שחור-גרון",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "דוכיפת": {
+    "latin": "Upupa epops",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Upupa epops": {
+    "latin": "Upupa epops",
+    "hebrew": "דוכיפת",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "דיה שחורה": {
+    "latin": "Milvus migrans",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Milvus migrans": {
+    "latin": "Milvus migrans",
+    "hebrew": "דיה שחורה",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "דישון מקראי": {
+    "latin": "Addax nasomaculatus",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Addax nasomaculatus": {
+    "latin": "Addax nasomaculatus",
+    "hebrew": "דישון מקראי",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "דלק": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "דרבן הודי": {
+    "latin": "Hystrix indica",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Hystrix indica": {
+    "latin": "Hystrix indica",
+    "hebrew": "דרבן הודי",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "דרור בית": {
+    "latin": "Passer domesticus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Passer domesticus": {
+    "latin": "Passer domesticus",
+    "hebrew": "דרור בית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "דרור ספרדי": {
+    "latin": "Passer hispaniolensis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Passer hispaniolensis": {
+    "latin": "Passer hispaniolensis",
+    "hebrew": "דרור ספרדי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "דררה מצויה": {
+    "latin": "Psittacula krameri",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "Psittacula krameri": {
+    "latin": "Psittacula krameri",
+    "hebrew": "דררה מצויה",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "ורדית אירופית": {
+    "latin": "Carpodacus erythrinus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Carpodacus erythrinus": {
+    "latin": "Carpodacus erythrinus",
+    "hebrew": "ורדית אירופית",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "זאב": {
+    "latin": "Canis lupus",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "Canis lupus": {
+    "latin": "Canis lupus",
+    "hebrew": "זאב",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "זהבן מחלל": {
+    "latin": "Oriolus oriolus",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Oriolus oriolus": {
+    "latin": "Oriolus oriolus",
+    "hebrew": "זהבן מחלל",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "זיקית ים-תיכונית": {
+    "latin": "Chamaeleo chamaeleon",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Chamaeleo chamaeleon": {
+    "latin": "Chamaeleo chamaeleon",
+    "hebrew": "זיקית ים-תיכונית",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "זמיר הירדן": {
+    "latin": "Luscinia megarhynchos",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Luscinia megarhynchos": {
+    "latin": "Luscinia megarhynchos",
+    "hebrew": "זמיר הירדן",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "זמיר מנומר": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "זמירון": {
+    "latin": "Acrocephalus melanopogon",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Acrocephalus melanopogon": {
+    "latin": "Acrocephalus melanopogon",
+    "hebrew": "זמירון",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "זעמן דק": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "זעמן זיתני": {
+    "latin": "Platyceps saharicus",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Platyceps saharicus": {
+    "latin": "Platyceps saharicus",
+    "hebrew": "זעמן זיתני",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "זעמן יהודה (מזרחי)": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "זעמן מטבעות": {
+    "latin": "Coluber nummifer",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Coluber nummifer": {
+    "latin": "Coluber nummifer",
+    "hebrew": "זעמן מטבעות",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "זעמן שחור": {
+    "latin": "Dolichophis jugularis",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Dolichophis jugularis": {
+    "latin": "Dolichophis jugularis",
+    "hebrew": "זעמן שחור",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "זרון סוף": {
+    "latin": "Circus aeruginosus",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Circus aeruginosus": {
+    "latin": "Circus aeruginosus",
+    "hebrew": "זרון סוף",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "זרון פס": {
+    "latin": "Circus pygargus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Circus pygargus": {
+    "latin": "Circus pygargus",
+    "hebrew": "זרון פס",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "זרון שדות": {
+    "latin": "Circus macrourus",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Circus macrourus": {
+    "latin": "Circus macrourus",
+    "hebrew": "זרון שדות",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "זרון תכול": {
+    "latin": "Circus cyaneus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Circus cyaneus": {
+    "latin": "Circus cyaneus",
+    "hebrew": "זרון תכול",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "זרזיר ארבה": {
+    "latin": "Sturnus roseus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Sturnus roseus": {
+    "latin": "Sturnus roseus",
+    "hebrew": "זרזיר ארבה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "זרזיר מצוי": {
+    "latin": "Sturnus vulgaris",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Sturnus vulgaris": {
+    "latin": "Sturnus vulgaris",
+    "hebrew": "זרזיר מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "זרעית השדה": {
+    "latin": "Alauda arvensis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Alauda arvensis": {
+    "latin": "Alauda arvensis",
+    "hebrew": "זרעית השדה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "זרעית קטנה": {
+    "latin": "Alauda gulgula",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Alauda gulgula": {
+    "latin": "Alauda gulgula",
+    "hebrew": "זרעית קטנה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חגלה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חדף": {
+    "latin": "Crocidura russula",
+    "class": "יונקים",
+    "status": "בסיכון נמוך"
+  },
+  "Crocidura russula": {
+    "latin": "Crocidura russula",
+    "hebrew": "חדף",
+    "class": "יונקים",
+    "status": "בסיכון נמוך"
+  },
+  "חובה קטנה": {
+    "latin": "Tetrax tetrax",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Tetrax tetrax": {
+    "latin": "Tetrax tetrax",
+    "hebrew": "חובה קטנה",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "חוגלת סלעים": {
+    "latin": "Alectoris chukar",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Alectoris chukar": {
+    "latin": "Alectoris chukar",
+    "hebrew": "חוגלת סלעים",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חוגת עצים": {
+    "latin": "Lullula arborea",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Lullula arborea": {
+    "latin": "Lullula arborea",
+    "hebrew": "חוגת עצים",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "חוחית": {
+    "latin": "Carduelis carduelis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Carduelis carduelis": {
+    "latin": "Carduelis carduelis",
+    "hebrew": "חוחית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חולד חיוור": {
+    "latin": "Spalax ehrenbergi",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Spalax ehrenbergi": {
+    "latin": "Spalax ehrenbergi",
+    "hebrew": "חולד חיוור",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "חולדה מצויה": {
+    "latin": "Rattus rattus",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Rattus rattus": {
+    "latin": "Rattus rattus",
+    "hebrew": "חולדה מצויה",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "חומט גמד": {
+    "latin": "Ablepharus rueppellii",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Ablepharus rueppellii": {
+    "latin": "Ablepharus rueppellii",
+    "hebrew": "חומט גמד",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "חומט מנומר": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "חומט פסים": {
+    "latin": "Mabuya vittata",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Mabuya vittata": {
+    "latin": "Mabuya vittata",
+    "hebrew": "חומט פסים",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "חופזי זהוב": {
+    "latin": "Pluvialis apricaria",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Pluvialis apricaria": {
+    "latin": "Pluvialis apricaria",
+    "hebrew": "חופזי זהוב",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חופזי מנומר": {
+    "latin": "Pluvialis squatarola",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "Pluvialis squatarola": {
+    "latin": "Pluvialis squatarola",
+    "hebrew": "חופזי מנומר",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "חופזי קטן": {
+    "latin": "Pluvialis fulva",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Pluvialis fulva": {
+    "latin": "Pluvialis fulva",
+    "hebrew": "חופזי קטן",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חופית אלפינית": {
+    "latin": "Calidris alpina",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Calidris alpina": {
+    "latin": "Calidris alpina",
+    "hebrew": "חופית אלפינית",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "חופית טמינק": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חופית לבנה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חופית להקנית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "חופית מגלית": {
+    "latin": "Calidris ferruginea",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Calidris ferruginea": {
+    "latin": "Calidris ferruginea",
+    "hebrew": "חופית מגלית",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "חופית קטנה": {
+    "latin": "Calidris minuta",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Calidris minuta": {
+    "latin": "Calidris minuta",
+    "hebrew": "חופית קטנה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חופמי אלכסנדרי": {
+    "latin": "Charadrius alexandrinus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Charadrius alexandrinus": {
+    "latin": "Charadrius alexandrinus",
+    "hebrew": "חופמי אלכסנדרי",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "חופמי גדות": {
+    "latin": "Charadrius dubius",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Charadrius dubius": {
+    "latin": "Charadrius dubius",
+    "hebrew": "חופמי גדות",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "חופמי חוף": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חופמי צווארון": {
+    "latin": "Charadrius hiaticula",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Charadrius hiaticula": {
+    "latin": "Charadrius hiaticula",
+    "hebrew": "חופמי צווארון",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חורפי": {
+    "latin": "Carduelis spinus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Carduelis spinus": {
+    "latin": "Carduelis spinus",
+    "hebrew": "חורפי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חזיר בר": {
+    "latin": "Sus scrofa",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Sus scrofa": {
+    "latin": "Sus scrofa",
+    "hebrew": "חזיר בר",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "חטפית אפורה": {
+    "latin": "Muscicapa striata",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Muscicapa striata": {
+    "latin": "Muscicapa striata",
+    "hebrew": "חטפית אפורה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חטפית גמדית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חטפית לבנת-עורף": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חיוויאי הנחשים": {
+    "latin": "Circaetus gallicus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Circaetus gallicus": {
+    "latin": "Circaetus gallicus",
+    "hebrew": "חיוויאי הנחשים",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חיוויאי להטוטן": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה (עולמי)"
+  },
+  "חכלילית סלעים": {
+    "latin": "Phoenicurus ochruros",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Phoenicurus ochruros": {
+    "latin": "Phoenicurus ochruros",
+    "hebrew": "חכלילית סלעים",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "חכלילית עצים": {
+    "latin": "Phoenicurus phoenicurus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Phoenicurus phoenicurus": {
+    "latin": "Phoenicurus phoenicurus",
+    "hebrew": "חכלילית עצים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חמסן טפיל": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חמסן רחב-אברה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חמריה חלודת-זנב": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "חנק משריץ": {
+    "latin": "Eryx jaculus",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Eryx jaculus": {
+    "latin": "Eryx jaculus",
+    "hebrew": "חנק משריץ",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "חנקן אדום-גב": {
+    "latin": "Lanius collurio",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Lanius collurio": {
+    "latin": "Lanius collurio",
+    "hebrew": "חנקן אדום-גב",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "חנקן אדום-ראש": {
+    "latin": "Lanius senator",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Lanius senator": {
+    "latin": "Lanius senator",
+    "hebrew": "חנקן אדום-ראש",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חנקן גדול": {
+    "latin": "Lanius excubitor",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Lanius excubitor": {
+    "latin": "Lanius excubitor",
+    "hebrew": "חנקן גדול",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חנקן נובי": {
+    "latin": "Lanius nubicus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Lanius nubicus": {
+    "latin": "Lanius nubicus",
+    "hebrew": "חנקן נובי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חנקן ערבות": {
+    "latin": "Lanius isabellinus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Lanius isabellinus": {
+    "latin": "Lanius isabellinus",
+    "hebrew": "חנקן ערבות",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חנקן שחור-מצח": {
+    "latin": "Lanius minor",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Lanius minor": {
+    "latin": "Lanius minor",
+    "hebrew": "חנקן שחור-מצח",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חסידה לבנה": {
+    "latin": "Ciconia ciconia",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Ciconia ciconia": {
+    "latin": "Ciconia ciconia",
+    "hebrew": "חסידה לבנה",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "חסידה שחורה": {
+    "latin": "Ciconia nigra",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Ciconia nigra": {
+    "latin": "Ciconia nigra",
+    "hebrew": "חסידה שחורה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חפרית מצויה": {
+    "latin": "",
+    "class": "דו-חיים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "חצוצרן שחור מקור": {
+    "latin": "Rhodospiza obsoleta",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Rhodospiza obsoleta": {
+    "latin": "Rhodospiza obsoleta",
+    "hebrew": "חצוצרן שחור מקור",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "חרגולן זמירי": {
+    "latin": "Locustella luscinioides",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Locustella luscinioides": {
+    "latin": "Locustella luscinioides",
+    "hebrew": "חרגולן זמירי",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "חרגולן נחלים": {
+    "latin": "Locustella fluviatilis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Locustella fluviatilis": {
+    "latin": "Locustella fluviatilis",
+    "hebrew": "חרגולן נחלים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חרדון מצוי": {
+    "latin": "Laudakia vulgaris",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Laudakia vulgaris": {
+    "latin": "Laudakia vulgaris",
+    "hebrew": "חרדון מצוי",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "חרטומית בינונית": {
+    "latin": "Gallinago media",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Gallinago media": {
+    "latin": "Gallinago media",
+    "hebrew": "חרטומית בינונית",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "חרטומית ביצות": {
+    "latin": "Gallinago gallinago",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Gallinago gallinago": {
+    "latin": "Gallinago gallinago",
+    "hebrew": "חרטומית ביצות",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חרטומית גמדית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חרטומן היערות": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חרמשון גדול": {
+    "latin": "Numenius arquata",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Numenius arquata": {
+    "latin": "Numenius arquata",
+    "hebrew": "חרמשון גדול",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "חרמשון קטן": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "חרמשית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "חתול ביצות": {
+    "latin": "Felis chaus",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "Felis chaus": {
+    "latin": "Felis chaus",
+    "hebrew": "חתול ביצות",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "חתול בית": {
+    "latin": "Felis silvestris",
+    "class": "יונקים",
+    "status": "מבוית"
+  },
+  "Felis silvestris": {
+    "latin": "Felis silvestris",
+    "hebrew": "חתול בית",
+    "class": "יונקים",
+    "status": "מבוית"
+  },
+  "חתול בר": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "טבלן בינוני": {
+    "latin": "Podiceps nigricollis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Podiceps nigricollis": {
+    "latin": "Podiceps nigricollis",
+    "hebrew": "טבלן בינוני",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "טבלן גמד": {
+    "latin": "Tachybaptus ruficollis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Tachybaptus ruficollis": {
+    "latin": "Tachybaptus ruficollis",
+    "hebrew": "טבלן גמד",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "טבלן מצויץ": {
+    "latin": "Podiceps cristatus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Podiceps cristatus": {
+    "latin": "Podiceps cristatus",
+    "hebrew": "טבלן מצויץ",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "טדורנה (ירוקת ראש)": {
+    "latin": "Tadorna tadorna",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Tadorna tadorna": {
+    "latin": "Tadorna tadorna",
+    "hebrew": "טדורנה (ירוקת ראש)",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "טסית הבתים": {
+    "latin": "Delichon urbica",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Delichon urbica": {
+    "latin": "Delichon urbica",
+    "hebrew": "טסית הבתים",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "טריטון פסים": {
+    "latin": "",
+    "class": "דו-חיים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "טריסטרמית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "יאורית": {
+    "latin": "Alopochen aegyptiacus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Alopochen aegyptiacus": {
+    "latin": "Alopochen aegyptiacus",
+    "hebrew": "יאורית",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "יונת הבית": {
+    "latin": "Columba livia domestica",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Columba livia domestica": {
+    "latin": "Columba livia domestica",
+    "hebrew": "יונת הבית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "יונת סלעים": {
+    "latin": "Columba livia",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Columba livia": {
+    "latin": "Columba livia",
+    "hebrew": "יונת סלעים",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "יונת ענק": {
+    "latin": "Columba palumbus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Columba palumbus": {
+    "latin": "Columba palumbus",
+    "hebrew": "יונת ענק",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "יונת עצים": {
+    "latin": "Columba oenas",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Columba oenas": {
+    "latin": "Columba oenas",
+    "hebrew": "יונת עצים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "יחמור פרסי": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "ינשוף עצים": {
+    "latin": "Asio otus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Asio otus": {
+    "latin": "Asio otus",
+    "hebrew": "ינשוף עצים",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "ינשוף שדות": {
+    "latin": "Asio flammeus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Asio flammeus": {
+    "latin": "Asio flammeus",
+    "hebrew": "ינשוף שדות",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "יסעור גדול": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "יסעור כהה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "יסעור מצוי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "יסעורון אטלנטי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "יערון גדול": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "יערון צהוב-צוואר": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "ירבוע מצוי": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "ירגזי מצוי": {
+    "latin": "Parus major",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Parus major": {
+    "latin": "Parus major",
+    "hebrew": "ירגזי מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "ירקון": {
+    "latin": "Carduelis chloris",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Carduelis chloris": {
+    "latin": "Carduelis chloris",
+    "hebrew": "ירקון",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "ישימונית מצויה": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "כוכית גדות": {
+    "latin": "Riparia riparia",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Riparia riparia": {
+    "latin": "Riparia riparia",
+    "hebrew": "כוכית גדות",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "כוס החרבות": {
+    "latin": "Athene noctua",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Athene noctua": {
+    "latin": "Athene noctua",
+    "hebrew": "כוס החרבות",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "כחול-חזה": {
+    "latin": "Luscinia svecica",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Luscinia svecica": {
+    "latin": "Luscinia svecica",
+    "hebrew": "כחול-חזה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "כחל": {
+    "latin": "Coracias garrulus",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Coracias garrulus": {
+    "latin": "Coracias garrulus",
+    "hebrew": "כחל",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "כלב": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "מבוית"
+  },
+  "כסוף מקור הודי": {
+    "latin": "Euodice malabarica",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Euodice malabarica": {
+    "latin": "Euodice malabarica",
+    "hebrew": "כסוף מקור הודי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "כפן": {
+    "latin": "Platalea leucorodia",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Platalea leucorodia": {
+    "latin": "Platalea leucorodia",
+    "hebrew": "כפן",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "כרוון מצוי": {
+    "latin": "Burhinus oedicnemus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Burhinus oedicnemus": {
+    "latin": "Burhinus oedicnemus",
+    "hebrew": "כרוון מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "לבן-חזה": {
+    "latin": "Halcyon smyrnensis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Halcyon smyrnensis": {
+    "latin": "Halcyon smyrnensis",
+    "hebrew": "לבן-חזה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "לבנית גדולה": {
+    "latin": "Egretta alba",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Egretta alba": {
+    "latin": "Egretta alba",
+    "hebrew": "לבנית גדולה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "לבנית קטנה": {
+    "latin": "Egretta garzetta",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Egretta garzetta": {
+    "latin": "Egretta garzetta",
+    "hebrew": "לבנית קטנה",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "לוחם": {
+    "latin": "Philomachus pugnax",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Philomachus pugnax": {
+    "latin": "Philomachus pugnax",
+    "hebrew": "לוחם",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "לוטרה אירופית": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "לטאה זריזה": {
+    "latin": "Lacerta laevis laevis",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Lacerta laevis laevis": {
+    "latin": "Lacerta laevis laevis",
+    "hebrew": "לטאה זריזה",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "לטאה ירוקה": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "בסכנת הכחדה"
+  },
+  "לילית מצויה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "לימוזה חומת בטן": {
+    "latin": "Limosa lapponica",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Limosa lapponica": {
+    "latin": "Limosa lapponica",
+    "hebrew": "לימוזה חומת בטן",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "לימוזה מצויה": {
+    "latin": "Limosa limosa",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Limosa limosa": {
+    "latin": "Limosa limosa",
+    "hebrew": "לימוזה מצויה",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "מגלן חום": {
+    "latin": "Plegadis falcinellus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Plegadis falcinellus": {
+    "latin": "Plegadis falcinellus",
+    "hebrew": "מגלן חום",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "מחרוזן הטבעות": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "עתידו בסכנה"
+  },
+  "מיינה מצויה": {
+    "latin": "Acridotheres tristis",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "Acridotheres tristis": {
+    "latin": "Acridotheres tristis",
+    "hebrew": "מיינה מצויה",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "מירומית לבנת-כנף": {
+    "latin": "Chlidonias leucopterus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Chlidonias leucopterus": {
+    "latin": "Chlidonias leucopterus",
+    "hebrew": "מירומית לבנת-כנף",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "מירומית לבנת לחי": {
+    "latin": "Chlidonias hybridus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Chlidonias hybridus": {
+    "latin": "Chlidonias hybridus",
+    "hebrew": "מירומית לבנת לחי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "מירומית שחורה": {
+    "latin": "Chlidonias niger",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Chlidonias niger": {
+    "latin": "Chlidonias niger",
+    "hebrew": "מירומית שחורה",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "מניפנית מצויה": {
+    "latin": "Ptyodactylus guttatus",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Ptyodactylus guttatus": {
+    "latin": "Ptyodactylus guttatus",
+    "hebrew": "מניפנית מצויה",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "מריון מצוי": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "מרית צפונית": {
+    "latin": "Anas clypeata",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anas clypeata": {
+    "latin": "Anas clypeata",
+    "hebrew": "מרית צפונית",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "נברן השדה": {
+    "latin": "Microtus guentheri",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Microtus guentheri": {
+    "latin": "Microtus guentheri",
+    "hebrew": "נברן השדה",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "נוטרייה": {
+    "latin": "Myocastor coypus",
+    "class": "יונקים",
+    "status": "פולש"
+  },
+  "Myocastor coypus": {
+    "latin": "Myocastor coypus",
+    "hebrew": "נוטרייה",
+    "class": "יונקים",
+    "status": "פולש"
+  },
+  "נחושית חולות": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "נחושית נחשונית": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "נחושית עינונית": {
+    "latin": "Chalcides ocellatus",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Chalcides ocellatus": {
+    "latin": "Chalcides ocellatus",
+    "hebrew": "נחושית עינונית",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "נחליאלי זנבתן": {
+    "latin": "Motacilla cinerea",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Motacilla cinerea": {
+    "latin": "Motacilla cinerea",
+    "hebrew": "נחליאלי זנבתן",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "נחליאלי לבן": {
+    "latin": "Motacilla alba",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Motacilla alba": {
+    "latin": "Motacilla alba",
+    "hebrew": "נחליאלי לבן",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "נחליאלי לימוני": {
+    "latin": "Motacilla citreola",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Motacilla citreola": {
+    "latin": "Motacilla citreola",
+    "hebrew": "נחליאלי לימוני",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "נחליאלי צהוב": {
+    "latin": "Motacilla flava",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Motacilla flava": {
+    "latin": "Motacilla flava",
+    "hebrew": "נחליאלי צהוב",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "נחש חולות חרטומן": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "עתידו בסכנה"
+  },
+  "נחש מים": {
+    "latin": "Natrix tessellata",
+    "class": "זוחלים",
+    "status": "בסיכון נמוך"
+  },
+  "Natrix tessellata": {
+    "latin": "Natrix tessellata",
+    "hebrew": "נחש מים",
+    "class": "זוחלים",
+    "status": "בסיכון נמוך"
+  },
+  "נחשיל מצוי": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "נטה אדומת ראש": {
+    "latin": "Netta rufina",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Netta rufina": {
+    "latin": "Netta rufina",
+    "hebrew": "נטה אדומת ראש",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "נמייה": {
+    "latin": "Herpestes ichneumon",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Herpestes ichneumon": {
+    "latin": "Herpestes ichneumon",
+    "hebrew": "נמייה",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "נץ גדול": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "נץ מצוי": {
+    "latin": "Accipiter nisus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Accipiter nisus": {
+    "latin": "Accipiter nisus",
+    "hebrew": "נץ מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "נץ קצר-אצבעות": {
+    "latin": "Accipiter brevipes",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Accipiter brevipes": {
+    "latin": "Accipiter brevipes",
+    "hebrew": "נץ קצר-אצבעות",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "נקר סורי": {
+    "latin": "Dendrocopos syriacus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Dendrocopos syriacus": {
+    "latin": "Dendrocopos syriacus",
+    "hebrew": "נקר סורי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "נשפון גדות": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "נשפון דק-אוזן": {
+    "latin": "Myotis nattereri",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "Myotis nattereri": {
+    "latin": "Myotis nattereri",
+    "hebrew": "נשפון דק-אוזן",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "נשר מקראי": {
+    "latin": "Gyps fulvus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Gyps fulvus": {
+    "latin": "Gyps fulvus",
+    "hebrew": "נשר מקראי",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "סבכי אפור": {
+    "latin": "Sylvia borin",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Sylvia borin": {
+    "latin": "Sylvia borin",
+    "hebrew": "סבכי אפור",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "סבכי חורש": {
+    "latin": "Sylvia hortensis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Sylvia hortensis": {
+    "latin": "Sylvia hortensis",
+    "hebrew": "סבכי חורש",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סבכי טוחנים": {
+    "latin": "Sylvia curruca",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Sylvia curruca": {
+    "latin": "Sylvia curruca",
+    "hebrew": "סבכי טוחנים",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סבכי ניצי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "סבכי קוצים": {
+    "latin": "Sylvia communis",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Sylvia communis": {
+    "latin": "Sylvia communis",
+    "hebrew": "סבכי קוצים",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "סבכי קפריסאי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "סבכי שחור-גרון": {
+    "latin": "Sylvia rueppelli",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Sylvia rueppelli": {
+    "latin": "Sylvia rueppelli",
+    "hebrew": "סבכי שחור-גרון",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "סבכי שחור-כיפה": {
+    "latin": "Sylvia atricapilla",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Sylvia atricapilla": {
+    "latin": "Sylvia atricapilla",
+    "hebrew": "סבכי שחור-כיפה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סבכי שחור-ראש": {
+    "latin": "Sylvia melanocephala",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Sylvia melanocephala": {
+    "latin": "Sylvia melanocephala",
+    "hebrew": "סבכי שחור-ראש",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סבראש": {
+    "latin": "Jynx torquilla",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Jynx torquilla": {
+    "latin": "Jynx torquilla",
+    "hebrew": "סבראש",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "סולה מצויה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "סוס": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "מבוית"
+  },
+  "סופית (מצויה)": {
+    "latin": "Gallinula chloropus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Gallinula chloropus": {
+    "latin": "Gallinula chloropus",
+    "hebrew": "סופית (מצויה)",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סייפן (עקוד)": {
+    "latin": "Recurvirostra avosetta",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Recurvirostra avosetta": {
+    "latin": "Recurvirostra avosetta",
+    "hebrew": "סייפן (עקוד)",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "סיס הגליל": {
+    "latin": "Apus affinis",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Apus affinis": {
+    "latin": "Apus affinis",
+    "hebrew": "סיס הגליל",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "סיס הרים": {
+    "latin": "Apus melba",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Apus melba": {
+    "latin": "Apus melba",
+    "hebrew": "סיס הרים",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סיס חוורוור": {
+    "latin": "Apus pallidus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Apus pallidus": {
+    "latin": "Apus pallidus",
+    "hebrew": "סיס חוורוור",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סיס חומות": {
+    "latin": "Apus apus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Apus apus": {
+    "latin": "Apus apus",
+    "hebrew": "סיס חומות",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סיקסק": {
+    "latin": "Hoplopterus spinosus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Hoplopterus spinosus": {
+    "latin": "Hoplopterus spinosus",
+    "hebrew": "סיקסק",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סלמנדרה מצויה": {
+    "latin": "",
+    "class": "דו-חיים",
+    "status": "בסכנת הכחדה"
+  },
+  "סלעית אירופית": {
+    "latin": "Oenanthe oenanthe",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Oenanthe oenanthe": {
+    "latin": "Oenanthe oenanthe",
+    "hebrew": "סלעית אירופית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סלעית חורף": {
+    "latin": "Oenanthe finschii",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Oenanthe finschii": {
+    "latin": "Oenanthe finschii",
+    "hebrew": "סלעית חורף",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "סלעית ערבות": {
+    "latin": "Oenanthe isabellina",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Oenanthe isabellina": {
+    "latin": "Oenanthe isabellina",
+    "hebrew": "סלעית ערבות",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "סלעית קיץ": {
+    "latin": "Oenanthe hispanica",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Oenanthe hispanica": {
+    "latin": "Oenanthe hispanica",
+    "hebrew": "סלעית קיץ",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "סמור משויש": {
+    "latin": "Vormela peregusna",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "Vormela peregusna": {
+    "latin": "Vormela peregusna",
+    "hebrew": "סמור משויש",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "סנונית מערות": {
+    "latin": "Hirundo daurica",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Hirundo daurica": {
+    "latin": "Hirundo daurica",
+    "hebrew": "סנונית מערות",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סנונית סלעים": {
+    "latin": "Ptyonoprogne rupestris",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Ptyonoprogne rupestris": {
+    "latin": "Ptyonoprogne rupestris",
+    "hebrew": "סנונית סלעים",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "סנונית רפתות": {
+    "latin": "Hirundo rustica",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Hirundo rustica": {
+    "latin": "Hirundo rustica",
+    "hebrew": "סנונית רפתות",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "סתרי מצוי": {
+    "latin": "Prunella modularis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Prunella modularis": {
+    "latin": "Prunella modularis",
+    "hebrew": "סתרי מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עגור אפור": {
+    "latin": "Grus grus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Grus grus": {
+    "latin": "Grus grus",
+    "hebrew": "עגור אפור",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עגור חן": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עורב אפור": {
+    "latin": "Corvus corone",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Corvus corone": {
+    "latin": "Corvus corone",
+    "hebrew": "עורב אפור",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "עורב חום עורף": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "עורב מזרע": {
+    "latin": "Corvus frugilegus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Corvus frugilegus": {
+    "latin": "Corvus frugilegus",
+    "hebrew": "עורב מזרע",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עורב שחור": {
+    "latin": "Corvus corax",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Corvus corax": {
+    "latin": "Corvus corax",
+    "hebrew": "עורב שחור",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "עורבני שחור-כיפה": {
+    "latin": "Garrulus glandarius",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Garrulus glandarius": {
+    "latin": "Garrulus glandarius",
+    "hebrew": "עורבני שחור-כיפה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "עזנייה שחורה": {
+    "latin": "Aegypius monachus",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Aegypius monachus": {
+    "latin": "Aegypius monachus",
+    "hebrew": "עזנייה שחורה",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "עזניית הנגב": {
+    "latin": "",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "עטלף פירות": {
+    "latin": "Rousettus aegyptiacus",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Rousettus aegyptiacus": {
+    "latin": "Rousettus aegyptiacus",
+    "hebrew": "עטלף פירות",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "עטלפון אירופי": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "עטלפון לבן-שוליים": {
+    "latin": "Pipistrellus kuhlii",
+    "class": "יונקים",
+    "status": "בסיכון נמוך"
+  },
+  "Pipistrellus kuhlii": {
+    "latin": "Pipistrellus kuhlii",
+    "hebrew": "עטלפון לבן-שוליים",
+    "class": "יונקים",
+    "status": "בסיכון נמוך"
+  },
+  "עיט גמדי": {
+    "latin": "Hieraaetus pennatus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Hieraaetus pennatus": {
+    "latin": "Hieraaetus pennatus",
+    "hebrew": "עיט גמדי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עיט זהוב": {
+    "latin": "Aquila chrysaetos",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Aquila chrysaetos": {
+    "latin": "Aquila chrysaetos",
+    "hebrew": "עיט זהוב",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "עיט חורש": {
+    "latin": "Aquila pomarina",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Aquila pomarina": {
+    "latin": "Aquila pomarina",
+    "hebrew": "עיט חורש",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "עיט ניצי": {
+    "latin": "Hieraaetus fasciatus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Hieraaetus fasciatus": {
+    "latin": "Hieraaetus fasciatus",
+    "hebrew": "עיט ניצי",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "עיט ערבות": {
+    "latin": "Aquila nipalensis",
+    "class": "עופות",
+    "status": "בסכנת הכחדה (עולמי)"
+  },
+  "Aquila nipalensis": {
+    "latin": "Aquila nipalensis",
+    "hebrew": "עיט ערבות",
+    "class": "עופות",
+    "status": "בסכנת הכחדה (עולמי)"
+  },
+  "עיט צפרדעים": {
+    "latin": "Aquila clanga",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "Aquila clanga": {
+    "latin": "Aquila clanga",
+    "hebrew": "עיט צפרדעים",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "עיט שמש": {
+    "latin": "Aquila heliaca",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "Aquila heliaca": {
+    "latin": "Aquila heliaca",
+    "hebrew": "עיט שמש",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "עיטם לבן-זנב": {
+    "latin": "Haliaeetus albicilla",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Haliaeetus albicilla": {
+    "latin": "Haliaeetus albicilla",
+    "hebrew": "עיטם לבן-זנב",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "עין-חתול חברבר": {
+    "latin": "Telescopus fallax",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Telescopus fallax": {
+    "latin": "Telescopus fallax",
+    "hebrew": "עין-חתול חברבר",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "עינחש": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "עכבר מצוי": {
+    "latin": "Mus musculus",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Mus musculus": {
+    "latin": "Mus musculus",
+    "hebrew": "עכבר מצוי",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "עלווית אפורה": {
+    "latin": "Phylloscopus trochilus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Phylloscopus trochilus": {
+    "latin": "Phylloscopus trochilus",
+    "hebrew": "עלווית אפורה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עלווית החורף": {
+    "latin": "Phylloscopus collybita",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Phylloscopus collybita": {
+    "latin": "Phylloscopus collybita",
+    "hebrew": "עלווית החורף",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "עלווית ירוקה": {
+    "latin": "Phylloscopus sibilatrix",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Phylloscopus sibilatrix": {
+    "latin": "Phylloscopus sibilatrix",
+    "hebrew": "עלווית ירוקה",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עלווית לבנת-בטן": {
+    "latin": "Phylloscopus bonelli",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Phylloscopus bonelli": {
+    "latin": "Phylloscopus bonelli",
+    "hebrew": "עלווית לבנת-בטן",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "עלווית צהובת גבות": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עפרוני מדבר": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "עפרוני מצויץ": {
+    "latin": "Galerida cristata",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Galerida cristata": {
+    "latin": "Galerida cristata",
+    "hebrew": "עפרוני מצויץ",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "עפרוני ענק": {
+    "latin": "Melanocorypha calandra",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Melanocorypha calandra": {
+    "latin": "Melanocorypha calandra",
+    "hebrew": "עפרוני ענק",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "עפרוני פסגות": {
+    "latin": "Melanocorypha bimaculata",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Melanocorypha bimaculata": {
+    "latin": "Melanocorypha bimaculata",
+    "hebrew": "עפרוני פסגות",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "עפרונן קצר-אצבעות": {
+    "latin": "Calandrella cinerea",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Calandrella cinerea": {
+    "latin": "Calandrella cinerea",
+    "hebrew": "עפרונן קצר-אצבעות",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "עקב חורף": {
+    "latin": "Buteo buteo",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Buteo buteo": {
+    "latin": "Buteo buteo",
+    "hebrew": "עקב חורף",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "עקב חורף מזרחי": {
+    "latin": "Buteo buteo vulpinus",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Buteo buteo vulpinus": {
+    "latin": "Buteo buteo vulpinus",
+    "hebrew": "עקב חורף מזרחי",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "עקב מכנסיים": {
+    "latin": "Buteo lagopus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Buteo lagopus": {
+    "latin": "Buteo lagopus",
+    "hebrew": "עקב מכנסיים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "עקב עיטי": {
+    "latin": "Buteo rufinus",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Buteo rufinus": {
+    "latin": "Buteo rufinus",
+    "hebrew": "עקב עיטי",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "פורפיריה כחולה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פיפיון אדום-גרון": {
+    "latin": "Anthus cervinus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anthus cervinus": {
+    "latin": "Anthus cervinus",
+    "hebrew": "פיפיון אדום-גרון",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פיפיון ארך רגליים": {
+    "latin": "Anthus richardi",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anthus richardi": {
+    "latin": "Anthus richardi",
+    "hebrew": "פיפיון ארך רגליים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פיפיון הרים": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "פיפיון זיתי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פיפיון מים": {
+    "latin": "Anthus spinoletta",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anthus spinoletta": {
+    "latin": "Anthus spinoletta",
+    "hebrew": "פיפיון מים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פיפיון עצים": {
+    "latin": "Anthus trivialis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anthus trivialis": {
+    "latin": "Anthus trivialis",
+    "hebrew": "פיפיון עצים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פיפיון צהוב": {
+    "latin": "Anthus campestris",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Anthus campestris": {
+    "latin": "Anthus campestris",
+    "hebrew": "פיפיון צהוב",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "פיפיון שדות": {
+    "latin": "Anthus pratensis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anthus pratensis": {
+    "latin": "Anthus pratensis",
+    "hebrew": "פיפיון שדות",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פלמינגו גדול": {
+    "latin": "Phoenicopterus roseus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Phoenicopterus roseus": {
+    "latin": "Phoenicopterus roseus",
+    "hebrew": "פלמינגו גדול",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פסמון מדבר": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "פצחן": {
+    "latin": "Coccothraustes coccothraustes",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Coccothraustes coccothraustes": {
+    "latin": "Coccothraustes coccothraustes",
+    "hebrew": "פצחן",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פרוש הרים": {
+    "latin": "Fringilla montifringilla",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Fringilla montifringilla": {
+    "latin": "Fringilla montifringilla",
+    "hebrew": "פרוש הרים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פרוש מצוי": {
+    "latin": "Fringilla coelebs",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Fringilla coelebs": {
+    "latin": "Fringilla coelebs",
+    "hebrew": "פרוש מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "פרנקולין שחור": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "פרס": {
+    "latin": "Gypaetus barbatus",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "Gypaetus barbatus": {
+    "latin": "Gypaetus barbatus",
+    "hebrew": "פרס",
+    "class": "עופות",
+    "status": "נכחד כמקנן"
+  },
+  "פרסף בהיר": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "פרסף גדול": {
+    "latin": "Rhinolophus ferrumequinum",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "Rhinolophus ferrumequinum": {
+    "latin": "Rhinolophus ferrumequinum",
+    "hebrew": "פרסף גדול",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "פרסף גמדי": {
+    "latin": "Rhinolophus hipposideros",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "Rhinolophus hipposideros": {
+    "latin": "Rhinolophus hipposideros",
+    "hebrew": "פרסף גמדי",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "פרפור עקוד": {
+    "latin": "Ceryle rudis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Ceryle rudis": {
+    "latin": "Ceryle rudis",
+    "hebrew": "פרפור עקוד",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "פשוש": {
+    "latin": "Prinia gracilis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Prinia gracilis": {
+    "latin": "Prinia gracilis",
+    "hebrew": "פשוש",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "פתן שחור": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "עתידו בסכנה"
+  },
+  "צב-יבשה מצוי": {
+    "latin": "Testudo graeca",
+    "class": "זוחלים",
+    "status": "עתידו בסכנה"
+  },
+  "Testudo graeca": {
+    "latin": "Testudo graeca",
+    "hebrew": "צב-יבשה מצוי",
+    "class": "זוחלים",
+    "status": "עתידו בסכנה"
+  },
+  "צב-ים חום": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "צב-ים ירוק": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "צב ביצות": {
+    "latin": "Mauremys rivulata",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Mauremys rivulata": {
+    "latin": "Mauremys rivulata",
+    "hebrew": "צב ביצות",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "צב רך": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "צבגון אדום-אוזן": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "פולש"
+  },
+  "צבוע מפוספס": {
+    "latin": "Hyaena hyaena",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "Hyaena hyaena": {
+    "latin": "Hyaena hyaena",
+    "hebrew": "צבוע מפוספס",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "צבי הנגב": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "צבי ישראלי": {
+    "latin": "Gazella gazella",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "Gazella gazella": {
+    "latin": "Gazella gazella",
+    "hebrew": "צבי ישראלי",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "צולל ביצות": {
+    "latin": "Aythya nyroca",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Aythya nyroca": {
+    "latin": "Aythya nyroca",
+    "hebrew": "צולל ביצות",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "צולל חלודי": {
+    "latin": "Aythya ferina",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "Aythya ferina": {
+    "latin": "Aythya ferina",
+    "hebrew": "צולל חלודי",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "צולל מצויץ": {
+    "latin": "Aythya fuligula",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Aythya fuligula": {
+    "latin": "Aythya fuligula",
+    "hebrew": "צולל מצויץ",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "צופית בוהקת": {
+    "latin": "Nectarinia osea",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Nectarinia osea": {
+    "latin": "Nectarinia osea",
+    "hebrew": "צופית בוהקת",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "צוצלת": {
+    "latin": "Streptopelia senegalensis",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "Streptopelia senegalensis": {
+    "latin": "Streptopelia senegalensis",
+    "hebrew": "צוצלת",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "צוקית בודדת": {
+    "latin": "Monticola solitarius",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Monticola solitarius": {
+    "latin": "Monticola solitarius",
+    "hebrew": "צוקית בודדת",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "צוקית חכלילית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "צחראש לבן": {
+    "latin": "Oxyura leucocephala",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Oxyura leucocephala": {
+    "latin": "Oxyura leucocephala",
+    "hebrew": "צחראש לבן",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "צטיה חלודית": {
+    "latin": "Cettia cetti",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Cettia cetti": {
+    "latin": "Cettia cetti",
+    "hebrew": "צטיה חלודית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "צפע מצוי": {
+    "latin": "Daboia palaestinae",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Daboia palaestinae": {
+    "latin": "Daboia palaestinae",
+    "hebrew": "צפע מצוי",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "צפרדע נחלים": {
+    "latin": "",
+    "class": "דו-חיים",
+    "status": "בסיכון נמוך"
+  },
+  "קאק (מצוי)": {
+    "latin": "Corvus monedula",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Corvus monedula": {
+    "latin": "Corvus monedula",
+    "hebrew": "קאק (מצוי)",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "קוצן מצוי": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "קוקייה אירופית": {
+    "latin": "Cuculus canorus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Cuculus canorus": {
+    "latin": "Cuculus canorus",
+    "hebrew": "קוקייה אירופית",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קוקייה מצויצת": {
+    "latin": "Clamator glandarius",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Clamator glandarius": {
+    "latin": "Clamator glandarius",
+    "hebrew": "קוקייה מצויצת",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "קורמורן גדול": {
+    "latin": "Phalacrocorax carbo",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Phalacrocorax carbo": {
+    "latin": "Phalacrocorax carbo",
+    "hebrew": "קורמורן גדול",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קורמורן גמדי": {
+    "latin": "Microcarbo pygmaeus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Microcarbo pygmaeus": {
+    "latin": "Microcarbo pygmaeus",
+    "hebrew": "קורמורן גמדי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "קזרקה חלודית": {
+    "latin": "Tadorna ferruginea",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Tadorna ferruginea": {
+    "latin": "Tadorna ferruginea",
+    "hebrew": "קזרקה חלודית",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קטה גדולה": {
+    "latin": "Pterocles orientalis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Pterocles orientalis": {
+    "latin": "Pterocles orientalis",
+    "hebrew": "קטה גדולה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "קטה חדת זנב": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "קטה סנגלית": {
+    "latin": "Pterocles senegallus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Pterocles senegallus": {
+    "latin": "Pterocles senegallus",
+    "hebrew": "קטה סנגלית",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "קיווית לבנת זנב": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קיווית להקנית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה (עולמי)"
+  },
+  "קיווית מצויצת": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "קיכלי אפור": {
+    "latin": "Turdus pilaris",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Turdus pilaris": {
+    "latin": "Turdus pilaris",
+    "hebrew": "קיכלי אפור",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קיכלי גדול": {
+    "latin": "Turdus viscivorus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Turdus viscivorus": {
+    "latin": "Turdus viscivorus",
+    "hebrew": "קיכלי גדול",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קיכלי רונן": {
+    "latin": "Turdus philomelos",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Turdus philomelos": {
+    "latin": "Turdus philomelos",
+    "hebrew": "קיכלי רונן",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קיפוד חולות": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "עתידו בסכנה"
+  },
+  "קיפוד מצוי": {
+    "latin": "Erinaceus concolor",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Erinaceus concolor": {
+    "latin": "Erinaceus concolor",
+    "hebrew": "קיפוד מצוי",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "קמטן": {
+    "latin": "Pseudopus apodus",
+    "class": "זוחלים",
+    "status": "בסיכון נמוך"
+  },
+  "Pseudopus apodus": {
+    "latin": "Pseudopus apodus",
+    "hebrew": "קמטן",
+    "class": "זוחלים",
+    "status": "בסיכון נמוך"
+  },
+  "קנית אירופית": {
+    "latin": "Acrocephalus arundinaceus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Acrocephalus arundinaceus": {
+    "latin": "Acrocephalus arundinaceus",
+    "hebrew": "קנית אירופית",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "קנית אפריקאית": {
+    "latin": "Acrocephalus stentoreus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Acrocephalus stentoreus": {
+    "latin": "Acrocephalus stentoreus",
+    "hebrew": "קנית אפריקאית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "קנית ביצות": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קנית בצרה": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "קנית פסים": {
+    "latin": "Acrocephalus schoenobaenus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Acrocephalus schoenobaenus": {
+    "latin": "Acrocephalus schoenobaenus",
+    "hebrew": "קנית פסים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "קנית קטנה": {
+    "latin": "Acrocephalus scirpaceus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Acrocephalus scirpaceus": {
+    "latin": "Acrocephalus scirpaceus",
+    "hebrew": "קנית קטנה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "קרפדה ירוקה": {
+    "latin": "Bufo viridis",
+    "class": "דו-חיים",
+    "status": "בסכנת הכחדה"
+  },
+  "Bufo viridis": {
+    "latin": "Bufo viridis",
+    "hebrew": "קרפדה ירוקה",
+    "class": "דו-חיים",
+    "status": "בסכנת הכחדה"
+  },
+  "קרקיר": {
+    "latin": "Anas querquedula",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Anas querquedula": {
+    "latin": "Anas querquedula",
+    "hebrew": "קרקיר",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "קרקל": {
+    "latin": "Caracal caracal",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "Caracal caracal": {
+    "latin": "Caracal caracal",
+    "hebrew": "קרקל",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "רחם": {
+    "latin": "Neophron percnopterus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Neophron percnopterus": {
+    "latin": "Neophron percnopterus",
+    "hebrew": "רחם",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "ריסה שחורת-רגל": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "רלית": {
+    "latin": "Rallus aquaticus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Rallus aquaticus": {
+    "latin": "Rallus aquaticus",
+    "hebrew": "רלית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "רמית": {
+    "latin": "Remiz pendulinus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Remiz pendulinus": {
+    "latin": "Remiz pendulinus",
+    "hebrew": "רמית",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שדמית אדומת כנף": {
+    "latin": "Glareola pratincola",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Glareola pratincola": {
+    "latin": "Glareola pratincola",
+    "hebrew": "שדמית אדומת כנף",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "שדמית שחורת כנף": {
+    "latin": "Glareola nordmanni",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Glareola nordmanni": {
+    "latin": "Glareola nordmanni",
+    "hebrew": "שדמית שחורת כנף",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "שועל מצוי": {
+    "latin": "Vulpes vulpes",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Vulpes vulpes": {
+    "latin": "Vulpes vulpes",
+    "hebrew": "שועל מצוי",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "שועל צוקים": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "שחור-ראש": {
+    "latin": "Rhynchocalamus melanocephalus",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Rhynchocalamus melanocephalus": {
+    "latin": "Rhynchocalamus melanocephalus",
+    "hebrew": "שחור-ראש",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "שחור זנב": {
+    "latin": "Cercomela melanura",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Cercomela melanura": {
+    "latin": "Cercomela melanura",
+    "hebrew": "שחור זנב",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "שחיינית רחבת מקור": {
+    "latin": "Phalaropus fulicarius",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Phalaropus fulicarius": {
+    "latin": "Phalaropus fulicarius",
+    "hebrew": "שחיינית רחבת מקור",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחף אגמים": {
+    "latin": "Larus ridibundus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Larus ridibundus": {
+    "latin": "Larus ridibundus",
+    "hebrew": "שחף אגמים",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחף אדום-מקור": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה (עולמי)"
+  },
+  "שחף אפרורי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחף ארמני": {
+    "latin": "Larus armenicus",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "Larus armenicus": {
+    "latin": "Larus armenicus",
+    "hebrew": "שחף ארמני",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "שחף גמדי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחף לבן-עין": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "שחף עיטי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחף צהוב-רגל": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "שחף צפוני/כספי": {
+    "latin": "Larus argentatus",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Larus argentatus": {
+    "latin": "Larus argentatus",
+    "hebrew": "שחף צפוני/כספי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "שחף צר-מקור": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחף שחור": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחף שחור-ראש": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחפית גמדית": {
+    "latin": "Sterna albifrons",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "Sterna albifrons": {
+    "latin": "Sterna albifrons",
+    "hebrew": "שחפית גמדית",
+    "class": "עופות",
+    "status": "בסכנת הכחדה"
+  },
+  "שחפית הים": {
+    "latin": "",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "שחפית כספית": {
+    "latin": "Hydroprogne caspia",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Hydroprogne caspia": {
+    "latin": "Hydroprogne caspia",
+    "hebrew": "שחפית כספית",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחפית עבת-מקור": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחפית רסן": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחפית שחורת-מקור": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שחרור": {
+    "latin": "Turdus merula",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Turdus merula": {
+    "latin": "Turdus merula",
+    "hebrew": "שחרור",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "שיחנית גדולה": {
+    "latin": "Hippolais languida",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Hippolais languida": {
+    "latin": "Hippolais languida",
+    "hebrew": "שיחנית גדולה",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "שיחנית זית": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "שיחנית קטנה": {
+    "latin": "Hippolais pallida",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Hippolais pallida": {
+    "latin": "Hippolais pallida",
+    "hebrew": "שיחנית קטנה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "שלדג גמדי": {
+    "latin": "Alcedo atthis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Alcedo atthis": {
+    "latin": "Alcedo atthis",
+    "hebrew": "שלדג גמדי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שלוון טלוא-ראש": {
+    "latin": "Eirenis rothii",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Eirenis rothii": {
+    "latin": "Eirenis rothii",
+    "hebrew": "שלוון טלוא-ראש",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "שלוון כתמים": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "שלוון קווים": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "שליו נודד": {
+    "latin": "Coturnix coturnix",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "Coturnix coturnix": {
+    "latin": "Coturnix coturnix",
+    "hebrew": "שליו נודד",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "שלך (מערבי)": {
+    "latin": "Pandion haliaetus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Pandion haliaetus": {
+    "latin": "Pandion haliaetus",
+    "hebrew": "שלך (מערבי)",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שלצדף": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "שממית בתים": {
+    "latin": "Mediodactylus orientalis",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Mediodactylus orientalis": {
+    "latin": "Mediodactylus orientalis",
+    "hebrew": "שממית בתים",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "שממית עצים": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "שנונית השפלה": {
+    "latin": "",
+    "class": "זוחלים",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "שעיר מצוי": {
+    "latin": "Otus scops",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Otus scops": {
+    "latin": "Otus scops",
+    "hebrew": "שעיר מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "שפן סלעים": {
+    "latin": "",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "שקנאי מסולסל": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסיכון נמוך (עולמי)"
+  },
+  "שקנאי מצוי": {
+    "latin": "Pelecanus onocrotalus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Pelecanus onocrotalus": {
+    "latin": "Pelecanus onocrotalus",
+    "hebrew": "שקנאי מצוי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שקנאי קטן": {
+    "latin": "Pelecanus rufescens",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Pelecanus rufescens": {
+    "latin": "Pelecanus rufescens",
+    "hebrew": "שקנאי קטן",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "שרקרק גמדי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "שרקרק ירוק": {
+    "latin": "",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "שרקרק מצוי": {
+    "latin": "Merops apiaster",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Merops apiaster": {
+    "latin": "Merops apiaster",
+    "hebrew": "שרקרק מצוי",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "שרשיר": {
+    "latin": "Anas crecca",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Anas crecca": {
+    "latin": "Anas crecca",
+    "hebrew": "שרשיר",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "תאו (ג'מוס) מים": {
+    "latin": "Bubalus bubalis",
+    "class": "יונקים",
+    "status": "מבוית"
+  },
+  "Bubalus bubalis": {
+    "latin": "Bubalus bubalis",
+    "hebrew": "תאו (ג'מוס) מים",
+    "class": "יונקים",
+    "status": "מבוית"
+  },
+  "תוכי אמזונס": {
+    "latin": "",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "תוכי נזירי": {
+    "latin": "",
+    "class": "עופות",
+    "status": "פולש"
+  },
+  "תור מזרחי": {
+    "latin": "Streptopelia orientalis",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Streptopelia orientalis": {
+    "latin": "Streptopelia orientalis",
+    "hebrew": "תור מזרחי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "תור מצוי": {
+    "latin": "Streptopelia turtur",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "Streptopelia turtur": {
+    "latin": "Streptopelia turtur",
+    "hebrew": "תור מצוי",
+    "class": "עופות",
+    "status": "בסיכון נמוך"
+  },
+  "תור צווארון": {
+    "latin": "Streptopelia decaocto",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Streptopelia decaocto": {
+    "latin": "Streptopelia decaocto",
+    "hebrew": "תור צווארון",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "תורית זנבנית": {
+    "latin": "Oena capensis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Oena capensis": {
+    "latin": "Oena capensis",
+    "hebrew": "תורית זנבנית",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "תחמס אירופי": {
+    "latin": "Caprimulgus europaeus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "Caprimulgus europaeus": {
+    "latin": "Caprimulgus europaeus",
+    "hebrew": "תחמס אירופי",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "תלום-קשקשים מצוי": {
+    "latin": "Malpolon insignitus",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "Malpolon insignitus": {
+    "latin": "Malpolon insignitus",
+    "hebrew": "תלום-קשקשים מצוי",
+    "class": "זוחלים",
+    "status": "לא בסיכון"
+  },
+  "תמירון": {
+    "latin": "Himantopus himantopus",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "Himantopus himantopus": {
+    "latin": "Himantopus himantopus",
+    "hebrew": "תמירון",
+    "class": "עופות",
+    "status": "עתידו בסכנה"
+  },
+  "תן זהוב": {
+    "latin": "Canis aureus",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "Canis aureus": {
+    "latin": "Canis aureus",
+    "hebrew": "תן זהוב",
+    "class": "יונקים",
+    "status": "לא בסיכון"
+  },
+  "תנשמת": {
+    "latin": "Tyto alba",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Tyto alba": {
+    "latin": "Tyto alba",
+    "hebrew": "תנשמת",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "תפוחית מצויה": {
+    "latin": "Carduelis cannabina",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Carduelis cannabina": {
+    "latin": "Carduelis cannabina",
+    "hebrew": "תפוחית מצויה",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "תפר": {
+    "latin": "Cisticola juncidis",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "Cisticola juncidis": {
+    "latin": "Cisticola juncidis",
+    "hebrew": "תפר",
+    "class": "עופות",
+    "status": "לא בסיכון"
+  },
+  "תרנגולת": {
+    "latin": "",
+    "class": "עופות",
+    "status": "מבוית"
+  },
+  "רחם מצוי": {
+    "latin": "Neophron percnopterus",
+    "class": "עופות",
+    "status": "בסכנת הכחדה חמורה"
+  },
+  "קרקל מצוי": {
+    "latin": "Caracal caracal",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "שלך מערבי": {
+    "latin": "Pandion haliaetus",
+    "class": "עופות",
+    "status": "לא בסיכון (עולמי)"
+  },
+  "צבי ארצישראלי": {
+    "latin": "Gazella gazella",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  },
+  "צבי א\"י": {
+    "latin": "Gazella gazella",
+    "class": "יונקים",
+    "status": "בסכנת הכחדה"
+  }
+}

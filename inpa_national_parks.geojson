@@ -1,0 +1,933 @@
+{
+  "type": "FeatureCollection",
+  "description": "גנים לאומיים עיקריים בישראל — קירוב לצורכי GPT.",
+  "source": "מבוסס על נתוני רשות הטבע והגנים — קירוב גיאוגרפי",
+  "crs": "WGS84",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי בניאס",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.72,
+        "center_lat": 33.269999999999996
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.68,
+              33.24
+            ],
+            [
+              35.76,
+              33.24
+            ],
+            [
+              35.76,
+              33.3
+            ],
+            [
+              35.68,
+              33.3
+            ],
+            [
+              35.68,
+              33.24
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי כורזים",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.584999999999994,
+        "center_lat": 32.935
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.55,
+              32.9
+            ],
+            [
+              35.62,
+              32.9
+            ],
+            [
+              35.62,
+              32.97
+            ],
+            [
+              35.55,
+              32.97
+            ],
+            [
+              35.55,
+              32.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי קיסריה",
+        "region": "מרכז",
+        "type": "national_park",
+        "center_lon": 34.915000000000006,
+        "center_lat": 32.519999999999996
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.88,
+              32.49
+            ],
+            [
+              34.95,
+              32.49
+            ],
+            [
+              34.95,
+              32.55
+            ],
+            [
+              34.88,
+              32.55
+            ],
+            [
+              34.88,
+              32.49
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי מגידו",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.195,
+        "center_lat": 32.599999999999994
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.17,
+              32.58
+            ],
+            [
+              35.22,
+              32.58
+            ],
+            [
+              35.22,
+              32.62
+            ],
+            [
+              35.17,
+              32.62
+            ],
+            [
+              35.17,
+              32.58
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי בית שאן",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.515,
+        "center_lat": 32.510000000000005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.49,
+              32.49
+            ],
+            [
+              35.54,
+              32.49
+            ],
+            [
+              35.54,
+              32.53
+            ],
+            [
+              35.49,
+              32.53
+            ],
+            [
+              35.49,
+              32.49
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי בית גוברין",
+        "region": "מרכז",
+        "type": "national_park",
+        "center_lon": 34.92,
+        "center_lat": 31.635
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.88,
+              31.6
+            ],
+            [
+              34.96,
+              31.6
+            ],
+            [
+              34.96,
+              31.67
+            ],
+            [
+              34.88,
+              31.67
+            ],
+            [
+              34.88,
+              31.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי מצדה",
+        "region": "מרכז",
+        "type": "national_park",
+        "center_lon": 35.365,
+        "center_lat": 31.335
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.34,
+              31.31
+            ],
+            [
+              35.39,
+              31.31
+            ],
+            [
+              35.39,
+              31.36
+            ],
+            [
+              35.34,
+              31.36
+            ],
+            [
+              35.34,
+              31.31
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי עין גדי",
+        "region": "מרכז",
+        "type": "national_park",
+        "center_lon": 35.42,
+        "center_lat": 31.490000000000002
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.38,
+              31.45
+            ],
+            [
+              35.46,
+              31.45
+            ],
+            [
+              35.46,
+              31.53
+            ],
+            [
+              35.38,
+              31.53
+            ],
+            [
+              35.38,
+              31.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי ממשית",
+        "region": "דרום",
+        "type": "national_park",
+        "center_lon": 34.775,
+        "center_lat": 30.815
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.73,
+              30.78
+            ],
+            [
+              34.82,
+              30.78
+            ],
+            [
+              34.82,
+              30.85
+            ],
+            [
+              34.73,
+              30.85
+            ],
+            [
+              34.73,
+              30.78
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי עבדת",
+        "region": "דרום",
+        "type": "national_park",
+        "center_lon": 34.795,
+        "center_lat": 30.82
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.75,
+              30.78
+            ],
+            [
+              34.84,
+              30.78
+            ],
+            [
+              34.84,
+              30.86
+            ],
+            [
+              34.75,
+              30.86
+            ],
+            [
+              34.75,
+              30.78
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי תמנע",
+        "region": "דרום",
+        "type": "national_park",
+        "center_lon": 35.03,
+        "center_lat": 29.82
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.98,
+              29.77
+            ],
+            [
+              35.08,
+              29.77
+            ],
+            [
+              35.08,
+              29.87
+            ],
+            [
+              34.98,
+              29.87
+            ],
+            [
+              34.98,
+              29.77
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי עכו העתיקה",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.085,
+        "center_lat": 32.92
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.07,
+              32.91
+            ],
+            [
+              35.1,
+              32.91
+            ],
+            [
+              35.1,
+              32.93
+            ],
+            [
+              35.07,
+              32.93
+            ],
+            [
+              35.07,
+              32.91
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי אשקלון",
+        "region": "מרכז",
+        "type": "national_park",
+        "center_lon": 34.59,
+        "center_lat": 31.674999999999997
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.56,
+              31.65
+            ],
+            [
+              34.62,
+              31.65
+            ],
+            [
+              34.62,
+              31.7
+            ],
+            [
+              34.56,
+              31.7
+            ],
+            [
+              34.56,
+              31.65
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי קיסריה",
+        "region": "מרכז",
+        "type": "national_park",
+        "center_lon": 34.915000000000006,
+        "center_lat": 32.515
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.88,
+              32.48
+            ],
+            [
+              34.95,
+              32.48
+            ],
+            [
+              34.95,
+              32.55
+            ],
+            [
+              34.88,
+              32.55
+            ],
+            [
+              34.88,
+              32.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי כרמל",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.025000000000006,
+        "center_lat": 32.685
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.95,
+              32.62
+            ],
+            [
+              35.1,
+              32.62
+            ],
+            [
+              35.1,
+              32.75
+            ],
+            [
+              34.95,
+              32.75
+            ],
+            [
+              34.95,
+              32.62
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי חי-בר ערבה",
+        "region": "דרום",
+        "type": "national_park",
+        "center_lon": 35.08,
+        "center_lat": 29.880000000000003
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.02,
+              29.82
+            ],
+            [
+              35.14,
+              29.82
+            ],
+            [
+              35.14,
+              29.94
+            ],
+            [
+              35.02,
+              29.94
+            ],
+            [
+              35.02,
+              29.82
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי טל",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.595,
+        "center_lat": 33.095
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.56,
+              33.07
+            ],
+            [
+              35.63,
+              33.07
+            ],
+            [
+              35.63,
+              33.12
+            ],
+            [
+              35.56,
+              33.12
+            ],
+            [
+              35.56,
+              33.07
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי כוכב הירדן",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.57,
+        "center_lat": 32.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.52,
+              32.6
+            ],
+            [
+              35.62,
+              32.6
+            ],
+            [
+              35.62,
+              32.68
+            ],
+            [
+              35.52,
+              32.68
+            ],
+            [
+              35.52,
+              32.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי בירם",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.45,
+        "center_lat": 33.075
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.42,
+              33.05
+            ],
+            [
+              35.48,
+              33.05
+            ],
+            [
+              35.48,
+              33.1
+            ],
+            [
+              35.42,
+              33.1
+            ],
+            [
+              35.42,
+              33.05
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי חמת טבריה",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.55,
+        "center_lat": 32.775
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.53,
+              32.76
+            ],
+            [
+              35.57,
+              32.76
+            ],
+            [
+              35.57,
+              32.79
+            ],
+            [
+              35.53,
+              32.79
+            ],
+            [
+              35.53,
+              32.76
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי ים כנרת",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.56999999999999,
+        "center_lat": 32.790000000000006
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.48,
+              32.7
+            ],
+            [
+              35.66,
+              32.7
+            ],
+            [
+              35.66,
+              32.88
+            ],
+            [
+              35.48,
+              32.88
+            ],
+            [
+              35.48,
+              32.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי גמלא",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.78,
+        "center_lat": 32.92
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.73,
+              32.88
+            ],
+            [
+              35.83,
+              32.88
+            ],
+            [
+              35.83,
+              32.96
+            ],
+            [
+              35.73,
+              32.96
+            ],
+            [
+              35.73,
+              32.88
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי בית אלפא",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.44,
+        "center_lat": 32.519999999999996
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.42,
+              32.5
+            ],
+            [
+              35.46,
+              32.5
+            ],
+            [
+              35.46,
+              32.54
+            ],
+            [
+              35.42,
+              32.54
+            ],
+            [
+              35.42,
+              32.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי ציפורי",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.29,
+        "center_lat": 32.765
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.26,
+              32.74
+            ],
+            [
+              35.32,
+              32.74
+            ],
+            [
+              35.32,
+              32.79
+            ],
+            [
+              35.26,
+              32.79
+            ],
+            [
+              35.26,
+              32.74
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "גן לאומי בלום",
+        "region": "צפון",
+        "type": "national_park",
+        "center_lon": 35.629999999999995,
+        "center_lat": 33.120000000000005
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.6,
+              33.1
+            ],
+            [
+              35.66,
+              33.1
+            ],
+            [
+              35.66,
+              33.14
+            ],
+            [
+              35.6,
+              33.14
+            ],
+            [
+              35.6,
+              33.1
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
